@@ -5,9 +5,13 @@
 `nmap++ $TGT`
 
 **SMB**
+
 `nbtscan -r 10.0.11.1`
+
 `enum4linux -USGPoi $TGT >> SMB.txt`
+
 `smbclient -L $TGT`
+
 `showmount -e $TGT`
 
 **SMTP** 
