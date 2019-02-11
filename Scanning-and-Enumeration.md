@@ -1,5 +1,3 @@
-[Define my target] 
-
 `TGT=x.x.x.x `
 
 **NMAP**
