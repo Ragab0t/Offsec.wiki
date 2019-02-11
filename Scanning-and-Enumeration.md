@@ -18,8 +18,6 @@
 
 `nmap -p 25 --script smtp-enum-users.nse,smtp-commands.nse $TGT`
 
-`python /root/VRFY.py $TGT root `
-
 **SNMP**
 
 `snmpcheck -t $TGT >> ENUM-SNMP.txt`
