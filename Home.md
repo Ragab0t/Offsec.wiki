@@ -5,3 +5,5 @@ Offsec PWK notes
 [2. Exploitation](https://github.com/Ragab0t/Offsec/wiki/Exploitation)
 
 [3. Exploit Development](https://github.com/Ragab0t/Offsec/wiki/3.-Exploit-Development)
+
+[4. Password Attacks](https://github.com/Ragab0t/Offsec/wiki/4.-Password-Attacks)
